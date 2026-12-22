@@ -1,0 +1,13 @@
+{
+  "name": "waqftech-theme",
+  "displayName": "WaqfTech Theme",
+  "description": "WaqfTech Dark UI theme for Antigravity with the WaqfTech emblem and a rotating Arabic dhikr and tasbeeh companion.",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "WaqfTech",
+    "url": "https://waqftech.org"
+  },
+  "homepage": "https://waqftech.org",
+  "repository": "https://github.com/WaqfTech/WaqfTech-Antigravity-theme"
+}
